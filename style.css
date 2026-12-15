@@ -1,0 +1,93 @@
+
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Prevent width and padding from overflowing */
+* {
+    box-sizing: border-box;
+}
+
+/* Set background color for the whole page */
+body {
+    background-color: #80b3c3;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Style the header */
+header {
+    background-color: #0d4f3a;
+    color: #ffffff;
+    padding: 35px;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Main heading */
+h1 {
+    font-size: 36px;
+    font-style: normal;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Style the sections */
+section {
+    background-color: #ffffff;
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Section headings */
+h2 {
+    color: #234d32;
+    font-size: 26px;
+    font-style: normal;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+}
+
+/* Paragraph styling */
+p {
+    color: #444444;
+    font-size: 18px;
+    font-style: normal;
+    text-align: left;
+    line-height: 1.8;
+    padding: 10px;
+    margin: 10px;
+}
+/* Image styling */
+img {
+    display: block;
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* List styling */
+ul {
+    list-style-type: disc;
+    width: fit-content;
+    margin: 20px auto;
+    text-align: left;
+    padding: 20px;
+}
+
+/* Horizontal line */
+hr {
+    border: 1px solid #234d32;
+}
